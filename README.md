@@ -1,4 +1,4 @@
-# OOP C++ Week 1
+# OOP C++ Week 2
 
 Bài tập thực hành C++ tuần 1 - Môn Lập trình hướng đối tượng.
 
